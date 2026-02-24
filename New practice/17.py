@@ -1,0 +1,15 @@
+Friends = {}
+
+name = input("Enter The Name : ")
+lang = input("Enter The Language : ")
+Friends.update({name:lang})
+name = input("Enter The Name : ")
+lang = input("Enter The Language : ")
+Friends.update({name:lang})
+name = input("Enter The Name : ")
+lang = input("Enter The Language : ")
+Friends.update({name:lang})
+name = input("Enter The Name : ")
+lang = input("Enter The Language : ")
+Friends.update({name:lang})
+print(Friends)
